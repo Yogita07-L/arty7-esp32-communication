@@ -1,0 +1,25 @@
+# Vivado generated files
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.wcfg
+*.xpr.user
+
+# VS Code
+.vscode/
+
+# OS/editor files
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
